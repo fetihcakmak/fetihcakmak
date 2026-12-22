@@ -31,32 +31,35 @@
 
 ### 🔭 Şu An Üzerinde Çalıştıklarım | Currently Building
 
-Bu projelerin kaynak kodu kapalıdır. <sub>(Source code is private.)</sub>
+Bu projelerin kaynak kodu kapalıdır. *Source code is private.*
 
-| Proje | Teknolojiler |
-| :--- | :--- |
-| **[Ötüken](https://apps.apple.com/tr/app/id6840317157)**<br>Göktürk döneminde geçen tarihî yönetim ve strateji oyunu. iOS'ta yayında, Android sürümü hazırlanıyor. | TypeScript, React, SVG, Capacitor |
-| **İSG Platformu**<br>6331 sayılı Kanun odaklı, çok kiracılı iş sağlığı ve güvenliği yönetim platformu; web paneli ve mobil saha uygulaması. | Next.js, Expo, PostgreSQL RLS |
-| **Dershane ve Öğrenci Koçluğu SaaS**<br>Kurum, koç, öğrenci ve velileri aynı akışta buluşturan çok kiracılı eğitim platformu. | NestJS, Next.js, Flutter, PostgreSQL, Redis |
-| **İŞKUR Görev Takip**<br>Üniversite bölümü için hoca ve öğrenci arasında görev, çalışma planı ve puantaj takibi. | ASP.NET Core, EF Core, SQL Server |
-| **Yeni mobil strateji oyunu**<br>Erken aşamada; ortak simülasyon çekirdeği ve yetkili sunucu mimarisi. | Unity, C#, .NET |
-| **Ağ Saldırısı Tespiti (UNSW-NB15)**<br>Büyük Veri Analitiği dersi ekip projesi; Spark analizi bölümünü üstleniyorum. | Apache Spark, Python |
+<!-- KART:CALISILAN -->
+<p align="center">
+  <a href="https://apps.apple.com/tr/app/id6840317157"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/otuken-koyu.svg"><img src="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/otuken-acik.svg" width="412" alt="Ötüken (iOS&#x27;ta yayında): Göktürk döneminde geçen tarihî yönetim ve strateji oyunu. Android sürümü hazırlanıyor. Teknolojiler: TypeScript, React, Capacitor."></picture></a>
+  <a href="https://github.com/GokturkFK"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/isg-koyu.svg"><img src="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/isg-acik.svg" width="412" alt="İSG Platformu (Geliştiriliyor): Çok kiracılı iş sağlığı ve güvenliği yönetimi: web paneli ve mobil saha uygulaması. Teknolojiler: Next.js, Expo, PostgreSQL."></picture></a>
+  <a href="https://github.com/GokturkFK"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/dershane-koyu.svg"><img src="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/dershane-acik.svg" width="412" alt="Dershane ve Öğrenci Koçluğu (Geliştiriliyor): Kurum, koç, öğrenci ve velileri aynı akışta buluşturan eğitim platformu. Teknolojiler: NestJS, Next.js, Flutter, Redis."></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/iskur-koyu.svg"><img src="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/iskur-acik.svg" width="412" alt="İŞKUR Görev Takip (Demo aşamasında): Hoca ile öğrenci arasında görev, aylık çalışma planı ve puantaj takibi. Teknolojiler: ASP.NET Core, Docker."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/strateji-koyu.svg"><img src="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/strateji-acik.svg" width="412" alt="Yeni mobil strateji oyunu (Erken aşama): Ortak simülasyon çekirdeği ve yetkili sunucu üzerine kurulan çevrim içi oyun. Teknolojiler: Unity, C#."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/unsw-koyu.svg"><img src="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/unsw-acik.svg" width="412" alt="Ağ Saldırısı Tespiti (Ders projesi): UNSW-NB15 ağ kayıtlarında saldırı analizi. Ekipte Spark analizini üstleniyorum. Teknolojiler: Apache Spark, Python."></picture>
+</p>
+<!-- /KART:CALISILAN -->
 
 ---
 
 ### 🛡️ Açık Kaynak Güvenlik Projeleri | Open-Source Security
 
-| Proje | Özet |
-| :--- | :--- |
-| [**gokturk-deception-mesh**](https://github.com/GokturkFK/gokturk-deception-mesh) | Air-gapped ortamlar için kimlik kanaryası (honeytoken) ve birleşik SOC alarm platformu. Go, NATS, PostgreSQL. |
-| [**gokkalkan**](https://github.com/GokturkFK/gokkalkan) | Yapay zekâ ajanları için çalışma zamanı güvenliği: MCP egress proxy, ajan honeypot'u, tool-poisoning tespiti. |
-| [**gokzincir**](https://github.com/GokturkFK/gokzincir) | İnsan olmayan kimliklerin envanteri, blast-radius grafiği ve sahte kimlikle yanal hareket tespiti. |
-| [**gokturk-core**](https://github.com/GokturkFK/gokturk-core) | Üç platformun paylaştığı Go çekirdeği: tuzak sözleşmesi ve korelasyon motoru. |
-| [**gokturk-av**](https://github.com/GokturkFK/gokturk-av) | Otonom araç siber güvenlik testi; UN R155 ve ISO/SAE 21434 raporlaması. |
-| [**gokturk-honeypot-soc**](https://github.com/GokturkFK/gokturk-honeypot-soc) | Çok servisli honeypot, MITRE ATT&CK eşlemesi ve canlı SOC paneli. |
-| [**gokturk-bypass**](https://github.com/GokturkFK/gokturk-bypass) | İzin öncelikli WAF/CDN araştırma platformu. |
+<!-- KART:GUVENLIK -->
+<p align="center">
+  <a href="https://github.com/GokturkFK/gokturk-deception-mesh"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/mesh-koyu.svg"><img src="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/mesh-acik.svg" width="412" alt="gokturk-deception-mesh (v0.1.0): Sahte kimlik bilgisi eker; saldırgan kullandığı anda SOC&#x27;a alarm düşer. Air-gapped çalışır. Teknolojiler: Go, NATS, PostgreSQL."></picture></a>
+  <a href="https://github.com/GokturkFK/gokkalkan"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/gokkalkan-koyu.svg"><img src="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/gokkalkan-acik.svg" width="412" alt="gokkalkan (Çalışır durumda): Yapay zekâ ajanlarının yetkisiz çıkışını ve zehirli araç çağrılarını çalışma anında keser. Teknolojiler: Go, MCP, PostgreSQL."></picture></a>
+  <a href="https://github.com/GokturkFK/gokzincir"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/gokzincir-koyu.svg"><img src="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/gokzincir-acik.svg" width="412" alt="gokzincir (Çalışır durumda): Servis hesabı ele geçerse saldırganın nerelere ulaşabileceğini grafikle gösterir. Teknolojiler: Go, PostgreSQL, Docker."></picture></a>
+  <a href="https://github.com/GokturkFK/gokturk-av"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/av-koyu.svg"><img src="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/av-acik.svg" width="412" alt="gokturk-av (v0.2.0): Otonom araçlar için siber güvenlik testi ve ISO/SAE 21434 risk raporlaması. Teknolojiler: Python, Streamlit, SQLite."></picture></a>
+  <a href="https://github.com/GokturkFK/gokturk-honeypot-soc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/honeypot-koyu.svg"><img src="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/honeypot-acik.svg" width="412" alt="gokturk-honeypot-soc (Tamamlandı): SSH, FTP, MySQL ve web tuzaklarına gelen saldırıları canlı SOC panelinde sınıflandırır. Teknolojiler: Python, Streamlit, SQLite."></picture></a>
+  <a href="https://github.com/GokturkFK/gokturk-bypass"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/bypass-koyu.svg"><img src="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/bypass-acik.svg" width="412" alt="gokturk-bypass (Araştırma): İzin verilen hedeflerde WAF ve CDN korumasının atlatılıp atlatılamadığını kanıtlar. Teknolojiler: Python."></picture></a>
+</p>
+<!-- /KART:GUVENLIK -->
 
-Bu profildeki diğer depolar bağımsız güvenlik araçları ve öğrenme projeleridir.
+`gokturk-deception-mesh`, `gokkalkan` ve `gokzincir` ortak bir Go çekirdeğini paylaşır: [**gokturk-core**](https://github.com/GokturkFK/gokturk-core). Bu profildeki diğer depolar bağımsız güvenlik araçları ve öğrenme projeleridir.
 
 ---
 
