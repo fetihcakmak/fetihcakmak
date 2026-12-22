@@ -2,8 +2,9 @@
 
 Kullanım: python kartlar/uret.py [dal]   (Pillow ve Windows'ta Segoe UI gerekir)
 Her kart için açık ve koyu temada birer SVG yazar, README'deki KART bloklarını yeniler.
-Proje simgeleri: Phosphor Icons (MIT). Teknoloji logoları: Simple Icons (CC0).
+Proje çizimleri: Ötüken oyunundan (GokturkFK, tüm hakları saklıdır). Teknoloji logoları: Simple Icons (CC0).
 """
+import base64
 import re
 import sys
 from html import escape
@@ -14,7 +15,7 @@ KOK = Path(__file__).resolve().parent
 README = KOK.parent / "README.md"
 DAL = sys.argv[1] if len(sys.argv) > 1 else "main"
 ADRES = f"https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/{DAL}/kartlar"
-G, Y, BOSLUK = 400, 172, 6  # BOSLUK: kartın altındaki saydam pay (telefonda kartlar bitişmesin)
+G, Y, BOSLUK = 400, 181, 6  # BOSLUK: kartın altındaki saydam pay (telefonda kartlar bitişmesin)
 
 ACIK = dict(zemin="#FFFFFF", cerceve="#D1D9E0", baslik="#1F2328", metin="#59636E", vurgu="#0B6B4F")
 KOYU = dict(zemin="#151B23", cerceve="#3D444D", baslik="#F0F6FC", metin="#9198A1", vurgu="#56C596")
@@ -32,44 +33,44 @@ TEKNO = {
     "MCP": ("modelcontextprotocol", None, None),
 }
 GOKTURK = "https://github.com/GokturkFK"
-# dosya, simge, alan, ad, durum, kullanılabilir mi, açıklama, teknolojiler, bağlantı
+# dosya, alan, ad, durum, kullanılabilir mi, açıklama, teknolojiler, bağlantı
 CALISILAN = [
-    ("otuken", "horse", "Oyun", "Ötüken", "iOS'ta yayında", True,
+    ("otuken", "Oyun", "Ötüken", "iOS'ta yayında", True,
      "Göktürk döneminde geçen tarihî yönetim ve strateji oyunu. Android sürümü hazırlanıyor.",
      ["TypeScript", "React", "Capacitor"], "https://apps.apple.com/tr/app/id6840317157"),
-    ("isg", "hard-hat", "Kurumsal SaaS", "İSG Platformu", "Geliştiriliyor", False,
+    ("isg", "Kurumsal SaaS", "İSG Platformu", "Geliştiriliyor", False,
      "Çok kiracılı iş sağlığı ve güvenliği yönetimi: web paneli ve mobil saha uygulaması.",
      ["Next.js", "Expo", "PostgreSQL"], GOKTURK),
-    ("dershane", "graduation-cap", "Eğitim SaaS", "Dershane ve Öğrenci Koçluğu", "Geliştiriliyor", False,
+    ("dershane", "Eğitim SaaS", "Dershane ve Öğrenci Koçluğu", "Geliştiriliyor", False,
      "Kurum, koç, öğrenci ve velileri aynı akışta buluşturan eğitim platformu.",
      ["NestJS", "Next.js", "Flutter", "Redis"], GOKTURK),
-    ("iskur", "clipboard-text", "Üniversite", "İŞKUR Görev Takip", "Demo aşamasında", True,
+    ("iskur", "Üniversite", "İŞKUR Görev Takip", "Demo aşamasında", True,
      "Hoca ile öğrenci arasında görev, aylık çalışma planı ve puantaj takibi.",
      ["ASP.NET Core", "Docker"], None),
-    ("strateji", "castle-turret", "Oyun", "Yeni mobil strateji oyunu", "Erken aşama", False,
+    ("strateji", "Oyun", "Yeni mobil strateji oyunu", "Erken aşama", False,
      "Ortak simülasyon çekirdeği ve yetkili sunucu üzerine kurulan çevrim içi oyun.",
      ["Unity", "C#"], None),
-    ("unsw", "pulse", "Büyük veri", "Ağ Saldırısı Tespiti", "Ders projesi", False,
+    ("unsw", "Büyük veri", "Ağ Saldırısı Tespiti", "Ders projesi", False,
      "UNSW-NB15 ağ kayıtlarında saldırı analizi. Ekipte Spark analizini üstleniyorum.",
      ["Apache Spark", "Python"], None),
 ]
 GUVENLIK = [
-    ("mesh", "fingerprint", "Aldatma teknolojisi", "gokturk-deception-mesh", "v0.1.0", True,
+    ("mesh", "Aldatma teknolojisi", "gokturk-deception-mesh", "v0.1.0", True,
      "Sahte kimlik bilgisi eker; saldırgan kullandığı anda SOC'a alarm düşer. Air-gapped çalışır.",
      ["Go", "NATS", "PostgreSQL"], GOKTURK + "/gokturk-deception-mesh"),
-    ("gokkalkan", "robot", "Yapay zekâ güvenliği", "gokkalkan", "Çalışır durumda", True,
+    ("gokkalkan", "Yapay zekâ güvenliği", "gokkalkan", "Çalışır durumda", True,
      "Yapay zekâ ajanlarının yetkisiz çıkışını ve zehirli araç çağrılarını çalışma anında keser.",
      ["Go", "MCP", "PostgreSQL"], GOKTURK + "/gokkalkan"),
-    ("gokzincir", "graph", "Kimlik güvenliği", "gokzincir", "Çalışır durumda", True,
+    ("gokzincir", "Kimlik güvenliği", "gokzincir", "Çalışır durumda", True,
      "Servis hesabı ele geçerse saldırganın nerelere ulaşabileceğini grafikle gösterir.",
      ["Go", "PostgreSQL", "Docker"], GOKTURK + "/gokzincir"),
-    ("av", "car-profile", "Otomotiv güvenliği", "gokturk-av", "v0.2.0", True,
+    ("av", "Otomotiv güvenliği", "gokturk-av", "v0.2.0", True,
      "Otonom araçlar için siber güvenlik testi ve ISO/SAE 21434 risk raporlaması.",
      ["Python", "Streamlit", "SQLite"], GOKTURK + "/gokturk-av"),
-    ("honeypot", "bug-beetle", "Aktif savunma", "gokturk-honeypot-soc", "Tamamlandı", True,
+    ("honeypot", "Aktif savunma", "gokturk-honeypot-soc", "Tamamlandı", True,
      "SSH, FTP, MySQL ve web tuzaklarına gelen saldırıları canlı SOC panelinde sınıflandırır.",
      ["Python", "Streamlit", "SQLite"], GOKTURK + "/gokturk-honeypot-soc"),
-    ("bypass", "wall", "Güvenlik araştırması", "gokturk-bypass", "Araştırma", False,
+    ("bypass", "Güvenlik araştırması", "gokturk-bypass", "Araştırma", False,
      "İzin verilen hedeflerde WAF ve CDN korumasının atlatılıp atlatılamadığını kanıtlar.",
      ["Python"], GOKTURK + "/gokturk-bypass"),
 ]
@@ -97,29 +98,30 @@ def ic(yol):
 
 
 def kart(k, koyu):
-    dosya, simge, alan, ad, durum, hazir, aciklama, tekno, _ = k
+    dosya, alan, ad, durum, hazir, aciklama, tekno, _ = k
     r = KOYU if koyu else ACIK
+    cizim = base64.b64encode((KOK / f"cizim/{dosya}.png").read_bytes()).decode()
     satirlar = satirla(aciklama, 14.5, G - 40)
     assert len(satirlar) <= 2, (ad, satirlar)
-    assert en(ad, 18, True) <= G - 100, ad
+    assert en(ad, 18, True) <= G - 108, ad
     p = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{G}" height="{Y+BOSLUK}" viewBox="0 0 {G} {Y+BOSLUK}" role="img" '
          f'aria-label="{escape(ad)}" font-family="-apple-system,\'Segoe UI\',Roboto,Helvetica,Arial,sans-serif">',
          f'<rect x=".5" y=".5" width="{G-1}" height="{Y-1}" rx="10" fill="{r["zemin"]}" stroke="{r["cerceve"]}"/>',
-         f'<g transform="translate(17 15) scale(.1875)" fill="{r["vurgu"]}">{ic(f"simge/{simge}.svg")}</g>',
-         f'<text x="78" y="33" font-size="13" fill="{r["metin"]}">{escape(alan)}</text>',
-         f'<text x="78" y="56" font-size="18" font-weight="600" fill="{r["baslik"]}">{escape(ad)}</text>',
-         f'<text x="{G-20}" y="33" text-anchor="end" font-size="13" fill="{r["metin"]}">{escape(durum)}</text>']
+         f'<image x="16" y="11" width="62" height="62" href="data:image/png;base64,{cizim}"/>',
+         f'<text x="92" y="35" font-size="13" fill="{r["metin"]}">{escape(alan)}</text>',
+         f'<text x="92" y="59" font-size="18" font-weight="600" fill="{r["baslik"]}">{escape(ad)}</text>',
+         f'<text x="{G-20}" y="35" text-anchor="end" font-size="13" fill="{r["metin"]}">{escape(durum)}</text>']
     # dolu nokta: kullanılabilir, halka: sürüyor
     x = G - 20 - en(durum, 13) - 9
-    p.append(f'<circle cx="{x:.1f}" cy="28.5" r="3.5" fill="{r["vurgu"] if hazir else "none"}" stroke="{r["vurgu"]}" stroke-width="1.5"/>')
+    p.append(f'<circle cx="{x:.1f}" cy="30.5" r="3.5" fill="{r["vurgu"] if hazir else "none"}" stroke="{r["vurgu"]}" stroke-width="1.5"/>')
     for i, s in enumerate(satirlar):
-        p.append(f'<text x="20" y="{87+i*21}" font-size="14.5" fill="{r["metin"]}">{escape(s)}</text>')
+        p.append(f'<text x="20" y="{98+i*21}" font-size="14.5" fill="{r["metin"]}">{escape(s)}</text>')
     x = 20
     for t in tekno:
         logo, acik, koyu_renk = TEKNO[t]
         renk = (koyu_renk if koyu else acik) or r["baslik"]
-        p.append(f'<g transform="translate({x:.1f} 135) scale(.75)" fill="{renk}">{ic(f"logo/{logo}.svg")}</g>'
-                 f'<text x="{x+25:.1f}" y="148.500" font-size="13" fill="{r["baslik"]}">{escape(t)}</text>')
+        p.append(f'<g transform="translate({x:.1f} 144) scale(.75)" fill="{renk}">{ic(f"logo/{logo}.svg")}</g>'
+                 f'<text x="{x+25:.1f}" y="157.500" font-size="13" fill="{r["baslik"]}">{escape(t)}</text>')
         x += 25 + en(t, 13) + 16
     assert x - 16 <= G - 16, (ad, x)
     return "\n".join(p + ["</svg>", ""])
@@ -128,7 +130,7 @@ def kart(k, koyu):
 def blok(kartlar):
     c = ['<p align="center">']
     for k in kartlar:
-        dosya, ad, durum, aciklama, tekno, bag = k[0], k[3], k[4], k[6], k[7], k[8]
+        dosya, ad, durum, aciklama, tekno, bag = k[0], k[2], k[3], k[5], k[6], k[7]
         alt = escape(f"{ad} ({durum}): {aciklama} Teknolojiler: {', '.join(tekno)}.")
         g = (f'<picture><source media="(prefers-color-scheme: dark)" srcset="{ADRES}/{dosya}-koyu.svg">'
              f'<img src="{ADRES}/{dosya}-acik.svg" width="412" alt="{alt}"></picture>')
