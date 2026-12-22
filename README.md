@@ -63,103 +63,59 @@ Bu projelerin kaynak kodu kapalıdır. *Source code is private.*
 
 ---
 
-### 🧰 Technology Stack & Security Tools
+### 🧰 Teknolojiler | Technology Stack
 
-💻 **Programming & Scripting**
-<br>
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=postgresql&logoColor=white)
+<!-- KART:TEKNOLOJI -->
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/tekno_guvenlik-koyu.svg"><img src="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/tekno_guvenlik-acik.svg" width="412" alt="Güvenlik ve ağ: Python, Go, Bash, Linux, Wireshark, IDS / IPS"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/tekno_sunucu-koyu.svg"><img src="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/tekno_sunucu-acik.svg" width="412" alt="Sunucu ve veri: ASP.NET Core, NestJS, PostgreSQL, Redis, NATS, Apache Spark"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/tekno_arayuz-koyu.svg"><img src="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/tekno_arayuz-acik.svg" width="412" alt="Web ve mobil: TypeScript, React, Next.js, Flutter, Expo, Capacitor"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/tekno_altyapi-koyu.svg"><img src="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/tekno_altyapi-acik.svg" width="412" alt="Oyun ve altyapı: Unity, C#, Docker, Cloudflare, GitHub Actions, IBM System x"></picture>
+</p>
+<!-- /KART:TEKNOLOJI -->
 
-📱 **Web, Mobile & Game**
-<br>
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-
-🔐 **Security & Infrastructure**
-<br>
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![NATS](https://img.shields.io/badge/NATS-27AAE1?style=for-the-badge&logo=natsdotio&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Network Security](https://img.shields.io/badge/IDS%2FIPS-000000?style=for-the-badge&logo=fortinet&logoColor=white)
-![IBM Servers](https://img.shields.io/badge/IBM_System_x-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
+**İlgi alanlarım:** aldatma teknolojisi, tespit mühendisliği, tehdit istihbaratı, ağ güvenliği, etik hackerlık ve siber güvenlikte yapay zekâ.
 
 ---
 
-## 📊 GitHub Stats
+### 🏅 Sertifikalar | Certifications
+
+<!-- KART:SERTIFIKA -->
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/sertifika_guvenlik-koyu.svg"><img src="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/sertifika_guvenlik-acik.svg" width="412" alt="Siber güvenlik: IBM Ethical Hacking with Open Source Tools (IBM / Coursera, Nisan 2026); Python for Cybersecurity Specialization (Infosec / Coursera, Mart 2026); IBM Generative AI for Cybersecurity Professionals (IBM / Coursera, Mart 2026); Google Cybersecurity Professional Certificate (Google / Coursera, Şubat 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/sertifika_temel-koyu.svg"><img src="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/main/kartlar/sertifika_temel-acik.svg" width="412" alt="Ağ, sistem ve yapay zekâ: Yapay Zekâ Uzmanlık Programı Temel Eğitimi (T.C. Sanayi ve Teknoloji Bakanlığı, Şubat 2026); The Bits and Bytes of Computer Networking (Google / Coursera, Şubat 2026); Operating Systems and You: Becoming a Power User (Google / Coursera, Şubat 2026)"></picture>
+</p>
+<!-- /KART:SERTIFIKA -->
+
+---
+
+### 📊 GitHub Etkinliği | Activity
 
 <div align="center">
 
-<table>
-<tr>
-<td><img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fetihcakmak&theme=github_dark" /></td>
-<td><img height="200" src="https://streak-stats.demolab.com?user=fetihcakmak&hide_border=true&background=0d1117&stroke=39d353&ring=39d353&fire=00ff41&currStreakLabel=39d353&sideLabels=8b949e&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" /></td>
-</tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=fetihcakmak&amp;locale=tr&amp;border_radius=10&amp;disable_animations=true&amp;background=151B23&amp;border=3D444D&amp;stroke=3D444D&amp;ring=56C596&amp;fire=56C596&amp;currStreakNum=F0F6FC&amp;sideNums=F0F6FC&amp;currStreakLabel=56C596&amp;sideLabels=F0F6FC&amp;dates=9198A1">
+  <img src="https://streak-stats.demolab.com?user=fetihcakmak&amp;locale=tr&amp;border_radius=10&amp;disable_animations=true&amp;background=FFFFFF&amp;border=D1D9E0&amp;stroke=D1D9E0&amp;ring=0B6B4F&amp;fire=0B6B4F&amp;currStreakNum=1F2328&amp;sideNums=1F2328&amp;currStreakLabel=0B6B4F&amp;sideLabels=1F2328&amp;dates=59636E" alt="Toplam katkı, güncel seri ve en uzun seri">
+</picture>
 
-</div>
-
----
-
-### 🐍 Contribution Snake
+<br><br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/output/github-contribution-grid-snake.svg">
+  <img alt="Son bir yılın katkı takvimi üzerinde ilerleyen yılan animasyonu" src="https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/output/github-contribution-grid-snake.svg">
 </picture>
 
----
-
-### 🏅 Certifications & Achievements
-
-| # | Sertifika | Kurum / Platform | Tarih |
-| :---: | :--- | :--- | :--- |
-| 🔴 | **Yapay Zekâ Uzmanlık Programı Temel Eğitimi** | <sub>T.C. Sanayi ve Teknoloji Bakanlığı</sub> | <sub>Şubat 2026</sub> |
-| 🔵 | **Google Cybersecurity Professional Certificate** | <sub>Google / Coursera</sub> | <sub>Şubat 2026</sub> |
-| 🔵 | **The Bits and Bytes of Computer Networking** | <sub>Google / Coursera</sub> | <sub>Şubat 2026</sub> |
-| 🔵 | **Operating Systems and You: Becoming a Power User** | <sub>Google / Coursera</sub> | <sub>Şubat 2026</sub> |
-| 🟣 | **IBM Generative AI for Cybersecurity Professionals** | <sub>IBM / Coursera</sub> | <sub>Mart 2026</sub> |
-| 🟢 | **Python for Cybersecurity Specialization** | <sub>Infosec / Coursera</sub> | <sub>Mart 2026</sub> |
-| 🟣 | **IBM Ethical Hacking with Open Source Tools** | <sub>IBM / Coursera</sub> | <sub>Nisan 2026</sub> |
-
----
-
-<div align="center">
-
-### 💡 Interests
-
-![Deception Technology](https://img.shields.io/badge/Deception_Technology-0d1117?style=for-the-badge&logo=hackaday&logoColor=10A880)
-![Detection Engineering](https://img.shields.io/badge/Detection_Engineering-0d1117?style=for-the-badge&logo=elastic&logoColor=1BC4C4)
-![Threat Intelligence](https://img.shields.io/badge/Threat_Intelligence-0d1117?style=for-the-badge&logo=virustotal&logoColor=1BC4C4)
-![Network Security](https://img.shields.io/badge/Network_Security-0d1117?style=for-the-badge&logo=cloudflare&logoColor=10A880)
-![Ethical Hacking](https://img.shields.io/badge/Ethical_Hacking-0d1117?style=for-the-badge&logo=hackthebox&logoColor=39d353)
-![AI in Cybersecurity](https://img.shields.io/badge/AI_in_Cybersecurity-0d1117?style=for-the-badge&logo=openai&logoColor=1BE7FF)
-
 </div>
-<br>
+
+---
+
+### 📫 İletişim | Contact
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/fetih-%C3%A7akmak/" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-007A33?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+  <a href="https://www.linkedin.com/in/fetih-%C3%A7akmak/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-007A33?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="mailto:cakmakfetih72@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-1BC4C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
+  <a href="mailto:cakmakfetih72@gmail.com"><img src="https://img.shields.io/badge/GMAIL-1BC4C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </div>
 
 <div align="center">
