@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1BE7FF,40:1BC4C4,70:10A880,100:007A33&height=160&section=header" width="100%" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=50&pause=1500&color=007A33&center=true&vCenter=true&width=800&height=100&lines=Fetih+%C3%87AKMAK;Cybersecurity;Threat+Hunting+%26+Defense" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=50&pause=1500&color=007A33&center=true&vCenter=true&width=800&height=100&lines=Fetih+%C3%87AKMAK;Cybersecurity;Threat+Hunting+%26+Defense;SaaS+%26+Game+Development" alt="Typing SVG" />
   </a>
 </div>
 
@@ -14,7 +14,7 @@
 <div align="center">
   <img src="https://img.shields.io/badge/Focus-Deception_Tech_%26_Threat_Intel-10A880?style=flat-square&labelColor=0d1117" alt="focus" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Building-G%C3%B6kt%C3%BCrk_Deception_Mesh-1BC4C4?style=flat-square&labelColor=0d1117" alt="building" />
+  <img src="https://img.shields.io/badge/Building-Multi--Tenant_SaaS_%26_Strategy_Games-1BC4C4?style=flat-square&labelColor=0d1117" alt="building" />
   &nbsp;
   <img src="https://img.shields.io/badge/MITRE-ATT%26CK_Aligned-052FAD?style=flat-square&labelColor=0d1117" alt="mitre" />
 </div>
@@ -23,33 +23,40 @@
 
 ### 🚀 Hakkımda | About Me
 
-**🇹🇷 TR:** **Siber Güvenlik, Aldatma Teknolojisi (Deception) ve Tehdit İstihbaratı** alanlarına odaklanan 4. sınıf Bilgisayar Mühendisliği öğrencisiyim. Akademik alıştırmalar yerine kurumsal ölçekte, üretime hazır güvenlik ürünleri geliştiriyorum: MITRE ATT&CK haritalı bir SOC honeypot platformundan, Go ve NATS üzerine kurulu *sıfır yanlış-pozitif* mimarili dağıtık bir aldatma ağına kadar. İlgim tespit mühendisliğinin zor tarafında: gürültü üretmeyen, air-gapped ortamda çalışan ve savunucunun gerçekten güvenebileceği alarmlar tasarlamak. 🛡️
+**🇹🇷 TR:** Selçuk Üniversitesi'nde 4. sınıf Bilgisayar Mühendisliği öğrencisiyim ve [GokturkFK](https://github.com/GokturkFK)'nın kurucu ortağıyım. Çıkış noktam siber güvenlik: aldatma teknolojisi, tespit mühendisliği ve yapay zekâ ajanlarının çalışma zamanı güvenliği üzerine açık kaynak araçlar geliştiriyorum. Aynı güvenlik disipliniyle çok kiracılı SaaS ürünleri ve strateji oyunları da yapıyorum.
 
-**🇬🇧 EN:** 4th-year Computer Engineering student focused on **Cybersecurity, Deception Technology, and Threat Intelligence**. Rather than academic exercises, I build production-grade security products — from a MITRE ATT&CK-mapped SOC honeypot platform to a distributed deception mesh built on Go and NATS with a *zero false positive by construction* architecture. My interest lies in the hard part of detection engineering: designing alerts that produce no noise, run air-gapped, and that a defender can actually trust. 🛡️
-
----
-
-### 🛡️ Mevcut Odak & Projeler
-
-* 🔭 **Şu an geliştirdiğim — Göktürk Deception Mesh:** Dağıtık aldatma ağı (Distributed Deception Mesh). Go monorepo, NATS mesajlaşma, PostgreSQL ve *sıfır yanlış-pozitif* mimarisi üzerine kurulu credential-canary tuzak sistemi. Air-gapped SOC dağıtımı için tasarlanıyor.
-* 🎯 **Uzun vadeli hedef — GÖKKALKAN:** Agentic AI Runtime Security — otonom AI ajanlarını çalışma anında koruyan güvenlik platformu.
-* 📡 **Aktif çalıştığım alan:** Cisco Packet Tracer ile ağ temelleri (VLAN segmentasyonu, ACL, SPAN/port mirroring) → sonraki adım GNS3/EVE-NG + Kali.
-* ✅ **Tamamlandı — SOC Honeypot Platformu:** YZ destekli, MITRE ATT&CK haritalı honeypot & tehdit istihbarat sistemi; hibrit analiz motoru, Tor/GeoIP zenginleştirme ve otomatik PDF raporlama (bitirme projesi).
-* ✅ **Tamamlandı — Otonom Araç (AV) Güvenlik Test Aracı:** ROS2/CARLA simülasyonu üzerinde otonom araç saldırı yüzeyini haritalayan güvenlik test & raporlama aracı; UN R155/R156 ve ISO/SAE 21434 taksonomisine bağlı.
-* 🌱 **Derinleştiğim Alanlar:** Aldatma teknolojisi (deception), tespit mühendisliği, tehdit istihbaratı ve güvenlik otomasyonları.
+**🇬🇧 EN:** 4th-year Computer Engineering student at Selçuk University and co-founder of [GokturkFK](https://github.com/GokturkFK). My background is in cybersecurity: I build open-source tools for deception technology, detection engineering and AI agent runtime security. I bring the same security discipline to multi-tenant SaaS products and strategy games.
 
 ---
 
-### 🏢 GokturkFK
+### 🔭 Şu An Üzerinde Çalıştıklarım | Currently Building
 
-Büyük ölçekli, kurumsal seviyedeki güvenlik ürünlerimi **GokturkFK** organizasyonu altında geliştiriyorum.
-Bu profildeki depolar ise bağımsız araçlar ve güvenlik betiklerinden oluşuyor.
+Bu projelerin kaynak kodu kapalıdır. <sub>(Source code is private.)</sub>
 
-<div align="center">
-  <a href="https://github.com/GokturkFK">
-    <img src="https://img.shields.io/badge/GokturkFK-Flagship_Security_Products-10A880?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="GokturkFK" />
-  </a>
-</div>
+| Proje | Teknolojiler |
+| :--- | :--- |
+| **[Ötüken](https://apps.apple.com/tr/app/id6840317157)**<br>Göktürk döneminde geçen tarihî yönetim ve strateji oyunu. iOS'ta yayında, Android sürümü hazırlanıyor. | TypeScript, React, SVG, Capacitor |
+| **İSG Platformu**<br>6331 sayılı Kanun odaklı, çok kiracılı iş sağlığı ve güvenliği yönetim platformu; web paneli ve mobil saha uygulaması. | Next.js, Expo, PostgreSQL RLS |
+| **Dershane ve Öğrenci Koçluğu SaaS**<br>Kurum, koç, öğrenci ve velileri aynı akışta buluşturan çok kiracılı eğitim platformu. | NestJS, Next.js, Flutter, PostgreSQL, Redis |
+| **İŞKUR Görev Takip**<br>Üniversite bölümü için hoca ve öğrenci arasında görev, çalışma planı ve puantaj takibi. | ASP.NET Core, EF Core, SQL Server |
+| **Yeni mobil strateji oyunu**<br>Erken aşamada; ortak simülasyon çekirdeği ve yetkili sunucu mimarisi. | Unity, C#, .NET |
+| **Ağ Saldırısı Tespiti (UNSW-NB15)**<br>Büyük Veri Analitiği dersi ekip projesi; Spark analizi bölümünü üstleniyorum. | Apache Spark, Python |
+
+---
+
+### 🛡️ Açık Kaynak Güvenlik Projeleri | Open-Source Security
+
+| Proje | Özet |
+| :--- | :--- |
+| [**gokturk-deception-mesh**](https://github.com/GokturkFK/gokturk-deception-mesh) | Air-gapped ortamlar için kimlik kanaryası (honeytoken) ve birleşik SOC alarm platformu. Go, NATS, PostgreSQL. |
+| [**gokkalkan**](https://github.com/GokturkFK/gokkalkan) | Yapay zekâ ajanları için çalışma zamanı güvenliği: MCP egress proxy, ajan honeypot'u, tool-poisoning tespiti. |
+| [**gokzincir**](https://github.com/GokturkFK/gokzincir) | İnsan olmayan kimliklerin envanteri, blast-radius grafiği ve sahte kimlikle yanal hareket tespiti. |
+| [**gokturk-core**](https://github.com/GokturkFK/gokturk-core) | Üç platformun paylaştığı Go çekirdeği: tuzak sözleşmesi ve korelasyon motoru. |
+| [**gokturk-av**](https://github.com/GokturkFK/gokturk-av) | Otonom araç siber güvenlik testi; UN R155 ve ISO/SAE 21434 raporlaması. |
+| [**gokturk-honeypot-soc**](https://github.com/GokturkFK/gokturk-honeypot-soc) | Çok servisli honeypot, MITRE ATT&CK eşlemesi ve canlı SOC paneli. |
+| [**gokturk-bypass**](https://github.com/GokturkFK/gokturk-bypass) | İzin öncelikli WAF/CDN araştırma platformu. |
+
+Bu profildeki diğer depolar bağımsız güvenlik araçları ve öğrenme projeleridir.
 
 ---
 
@@ -60,8 +67,20 @@ Bu profildeki depolar ise bağımsız araçlar ve güvenlik betiklerinden oluşu
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=postgresql&logoColor=white)
+
+📱 **Web, Mobile & Game**
+<br>
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 
 🔐 **Security & Infrastructure**
 <br>
@@ -70,6 +89,8 @@ Bu profildeki depolar ise bağımsız araçlar ve güvenlik betiklerinden oluşu
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![NATS](https://img.shields.io/badge/NATS-27AAE1?style=for-the-badge&logo=natsdotio&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![Network Security](https://img.shields.io/badge/IDS%2FIPS-000000?style=for-the-badge&logo=fortinet&logoColor=white)
 ![IBM Servers](https://img.shields.io/badge/IBM_System_x-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
 
@@ -85,16 +106,6 @@ Bu profildeki depolar ise bağımsız araçlar ve güvenlik betiklerinden oluşu
 <td><img height="200" src="https://streak-stats.demolab.com?user=fetihcakmak&hide_border=true&background=0d1117&stroke=39d353&ring=39d353&fire=00ff41&currStreakLabel=39d353&sideLabels=8b949e&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" /></td>
 </tr>
 </table>
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fetihcakmak&bg_color=0d1117&color=39d353&line=39d353&point=00ff41&area=true&area_color=39d353&hide_border=true" />
 
 </div>
 
