@@ -2,9 +2,8 @@
 
 Kullanım: python kartlar/uret.py [dal]   (Pillow ve Windows'ta Segoe UI gerekir)
 Her kart için açık ve koyu temada birer SVG yazar, README'deki KART bloklarını yeniler.
-Proje çizimleri: Ötüken oyunundan (GokturkFK, tüm hakları saklıdır). Teknoloji logoları: Simple Icons (CC0); iki genel simge Phosphor Icons (MIT).
+Amblemler: Phosphor Icons (MIT); kurt amblemi gokturk-bypass deposundan (GokturkFK). Teknoloji logoları: Simple Icons (CC0); iki genel simge Phosphor Icons.
 """
-import base64
 import re
 import sys
 from html import escape
@@ -17,8 +16,8 @@ DAL = sys.argv[1] if len(sys.argv) > 1 else "main"
 ADRES = f"https://raw.githubusercontent.com/fetihcakmak/fetihcakmak/{DAL}/kartlar"
 G, Y, BOSLUK = 400, 181, 6  # BOSLUK: kartın altındaki saydam pay (telefonda kartlar bitişmesin)
 
-ACIK = dict(zemin="#FFFFFF", cerceve="#D1D9E0", baslik="#1F2328", metin="#59636E", vurgu="#0B6B4F")
-KOYU = dict(zemin="#151B23", cerceve="#3D444D", baslik="#F0F6FC", metin="#9198A1", vurgu="#56C596")
+ACIK = dict(zemin="#FFFFFF", cerceve="#D1D9E0", baslik="#1F2328", metin="#59636E", vurgu="#0B6B4F", kutu="#123F31", amblem="#FFFFFF")
+KOYU = dict(zemin="#151B23", cerceve="#3D444D", baslik="#F0F6FC", metin="#9198A1", vurgu="#56C596", kutu="#1C4D3D", amblem="#EAF6F1")
 # teknoloji: (logo dosyası, açık temada renk, koyu temada renk); None = yazı rengi
 TEKNO = {
     "TypeScript": ("typescript", "#3178C6", "#5A9BE0"), "React": ("react", "#0E8FB5", "#61DAFB"),
@@ -138,15 +137,17 @@ def logo_ciz(t, x, y, koyu):
 def govde(dosya, alan, ad, yukseklik, koyu):
     """Bütün kartların ortak üst kısmı: çerçeve, çizim, alan ve ad."""
     r = KOYU if koyu else ACIK
-    cizim = base64.b64encode((KOK / f"cizim/{dosya}.png").read_bytes()).decode()
+    # Phosphor 256x256; kurt amblemi 64 birim genişliğinde
+    yer = "translate(27.5 23) scale(.5156)" if dosya == "otuken" else "translate(28.5 26.5) scale(.1211)"
     assert en(ad, 18, True) <= G - 108, ad
     tum = yukseklik + BOSLUK
     return [f'<svg xmlns="http://www.w3.org/2000/svg" width="{G}" height="{tum}" viewBox="0 0 {G} {tum}" role="img" '
             f'aria-label="{escape(ad)}" font-family="-apple-system,\'Segoe UI\',Roboto,Helvetica,Arial,sans-serif">',
             f'<rect x=".5" y=".5" width="{G-1}" height="{yukseklik-1}" rx="10" fill="{r["zemin"]}" stroke="{r["cerceve"]}"/>',
-            f'<image x="16" y="11" width="62" height="62" href="data:image/png;base64,{cizim}"/>',
-            f'<text x="92" y="35" font-size="13" fill="{r["metin"]}">{escape(alan)}</text>',
-            f'<text x="92" y="59" font-size="18" font-weight="600" fill="{r["baslik"]}">{escape(ad)}</text>']
+            f'<rect x="20" y="18" width="48" height="48" rx="11" fill="{r["kutu"]}"/>',
+            f'<g transform="{yer}" fill="{r["amblem"]}">{ic(f"amblem/{dosya}.svg").replace("currentColor", r["amblem"])}</g>',
+            f'<text x="82" y="36" font-size="13" fill="{r["metin"]}">{escape(alan)}</text>',
+            f'<text x="82" y="60" font-size="18" font-weight="600" fill="{r["baslik"]}">{escape(ad)}</text>']
 
 
 def tekno_kart(k, koyu):
@@ -177,10 +178,10 @@ def kart(k, koyu):
     satirlar = satirla(aciklama, 14.5, G - 40)
     assert len(satirlar) <= 2, (ad, satirlar)
     p = govde(dosya, alan, ad, Y, koyu)
-    p.append(f'<text x="{G-20}" y="35" text-anchor="end" font-size="13" fill="{r["metin"]}">{escape(durum)}</text>')
+    p.append(f'<text x="{G-20}" y="36" text-anchor="end" font-size="13" fill="{r["metin"]}">{escape(durum)}</text>')
     # dolu nokta: kullanılabilir, halka: sürüyor
     x = G - 20 - en(durum, 13) - 9
-    p.append(f'<circle cx="{x:.1f}" cy="30.5" r="3.5" fill="{r["vurgu"] if hazir else "none"}" stroke="{r["vurgu"]}" stroke-width="1.5"/>')
+    p.append(f'<circle cx="{x:.1f}" cy="31.5" r="3.5" fill="{r["vurgu"] if hazir else "none"}" stroke="{r["vurgu"]}" stroke-width="1.5"/>')
     for i, s in enumerate(satirlar):
         p.append(f'<text x="20" y="{98+i*21}" font-size="14.5" fill="{r["metin"]}">{escape(s)}</text>')
     x = 20

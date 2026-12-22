@@ -21,7 +21,7 @@
 
 ---
 
-### 🚀 Hakkımda | About Me
+### Hakkımda | About Me
 
 **🇹🇷 TR:** Selçuk Üniversitesi'nde 4. sınıf Bilgisayar Mühendisliği öğrencisiyim ve [GokturkFK](https://github.com/GokturkFK)'nın kurucu ortağıyım. Çıkış noktam siber güvenlik: aldatma teknolojisi, tespit mühendisliği ve yapay zekâ ajanlarının çalışma zamanı güvenliği üzerine açık kaynak araçlar geliştiriyorum. Aynı güvenlik disipliniyle çok kiracılı SaaS ürünleri ve strateji oyunları da yapıyorum.
 
@@ -29,7 +29,7 @@
 
 ---
 
-### 🔭 Şu An Üzerinde Çalıştıklarım | Currently Building
+### Şu An Üzerinde Çalıştıklarım | Currently Building
 
 Bu projelerin kaynak kodu kapalıdır. *Source code is private.*
 
@@ -46,7 +46,7 @@ Bu projelerin kaynak kodu kapalıdır. *Source code is private.*
 
 ---
 
-### 🛡️ Açık Kaynak Güvenlik Projeleri | Open-Source Security
+### Açık Kaynak Güvenlik Projeleri | Open-Source Security
 
 <!-- KART:GUVENLIK -->
 <p align="center">
@@ -63,7 +63,7 @@ Bu projelerin kaynak kodu kapalıdır. *Source code is private.*
 
 ---
 
-### 🧰 Teknolojiler | Technology Stack
+### Teknolojiler | Technology Stack
 
 <!-- KART:TEKNOLOJI -->
 <p align="center">
@@ -78,7 +78,7 @@ Bu projelerin kaynak kodu kapalıdır. *Source code is private.*
 
 ---
 
-### 🏅 Sertifikalar | Certifications
+### Sertifikalar | Certifications
 
 <!-- KART:SERTIFIKA -->
 <p align="center">
@@ -89,7 +89,7 @@ Bu projelerin kaynak kodu kapalıdır. *Source code is private.*
 
 ---
 
-### 📊 GitHub Etkinliği | Activity
+### GitHub Etkinliği | Activity
 
 <div align="center">
 
@@ -110,7 +110,7 @@ Bu projelerin kaynak kodu kapalıdır. *Source code is private.*
 
 ---
 
-### 📫 İletişim | Contact
+### İletişim | Contact
 
 <div align="center">
   <a href="https://www.linkedin.com/in/fetih-%C3%A7akmak/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-007A33?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
